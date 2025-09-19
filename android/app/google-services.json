@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "793908780903",
+    "project_id": "smartbustrackersih",
+    "storage_bucket": "smartbustrackersih.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:793908780903:android:ee7ce1f3064044f5b659c2",
+        "android_client_info": {
+          "package_name": "com.example.bus_tracker_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDGMXVkBHHCn-63banaZ6FPPb9BbTmY188"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

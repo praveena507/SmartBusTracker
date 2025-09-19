@@ -1,0 +1,28 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "smartbustrackersih",
+          "appId": "1:793908780903:android:ee7ce1f3064044f5b659c2",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "smartbustrackersih",
+          "configurations": {
+            "android": "1:793908780903:android:ee7ce1f3064044f5b659c2",
+            "ios": "1:793908780903:ios:f2936c798073e66db659c2",
+            "macos": "1:793908780903:ios:f2936c798073e66db659c2",
+            "web": "1:793908780903:web:26849dc00c312062b659c2",
+            "windows": "1:793908780903:web:07d6441a8f4c5114b659c2"
+          }
+        }
+      }
+    }
+  },
+  "firestore": {
+    "rules": "firestore.rules"
+  }
+}

@@ -1,0 +1,49 @@
+name: bus_tracker
+description: Real-Time Public Transport Tracking for Small Cities
+
+# Prevent accidental publishing to pub.dev.
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  # UPDATED: Modern SDK constraint for latest Dart and Flutter features.
+  sdk: '>=3.3.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Firebase and Google Services - Versions are stable and compatible.
+  firebase_core: ^2.27.0
+  firebase_auth: ^4.17.8
+  cloud_firestore: ^4.15.8
+  geolocator: ^11.0.0
+  google_maps_flutter: ^2.5.3
+
+  # State Management
+  provider: ^6.1.2
+
+  intl: any
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  # UPDATED: A newer version of flutter_lints is typically used with a modern SDK.
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+
+  # IMPORTANT: To use assets, you must create the folder first.
+  # Uncomment the line below only after you create an 'assets/images/' directory.
+  # assets:
+  #  - assets/images/
+
+  # IMPORTANT: To use custom fonts, you must have the font files in this exact location.
+  # If you don't have these files, you should comment out this section to avoid errors.
+  fonts:
+    - family: OpenSans
+      fonts:
+        - asset: assets/fonts/OpenSans-Regular.ttf
+        - asset: assets/fonts/OpenSans-Bold.ttf
