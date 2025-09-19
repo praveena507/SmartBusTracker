@@ -4,42 +4,27 @@
 *.pyc
 *.swp
 .DS_Store
-.atom/
-.build/
-.buildlog/
-.history
-.svn/
-.swiftpm/
-migrate_working_dir/
 
-# IntelliJ related
-*.iml
-*.ipr
-*.iws
-.idea/
-
-# The .vscode folder contains launch configuration and tasks you configure in
-# VS Code which you may wish to be included in version control, so this line
-# is commented out by default.
-#.vscode/
-
-# Flutter/Dart/Pub related
-**/doc/api/
-**/ios/Flutter/.last_build_id
+# Flutter/Dart auto-generated files
 .dart_tool/
+.flutter-plugins
 .flutter-plugins-dependencies
+.packages
 .pub-cache/
 .pub/
-/build/
-/coverage/
+build/
 
-# Symbolication related
+# IDE-specific files (e.g., Android Studio, VS Code)
+.idea/
+*.iml
+*.iws
+.vscode/
+
+# Sensitive Firebase configuration files
+# IMPORTANT: These files contain private API keys and should NEVER be committed.
+# They are generated automatically by the `flutterfire configure` command.
+/android/app/google-services.json
+/ios/Runner/GoogleService-Info.plist
+
+# Symbols
 app.*.symbols
-
-# Obfuscation related
-app.*.map.json
-
-# Android Studio will place build artifacts here
-/android/app/debug
-/android/app/profile
-/android/app/release
